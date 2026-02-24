@@ -10,7 +10,7 @@ public class MusicOrganizer
 {
     // An ArrayList for storing the file names of music files.
     private ArrayList<String> files;
-        
+    
     /**
      * Create a MusicOrganizer
      */
@@ -57,6 +57,12 @@ public class MusicOrganizer
     {
         if(index >= 0 && index < files.size()) {
             files.remove(index);
+        }
+    }
+    
+    public void checkIndex(int index) {
+        if(! (index >= 0 && index < files.size()) ) {
+           System.out.println("Invalid index.. Please use a vlue in the range 0-" +(files.size()-1));
         }
     }
 }

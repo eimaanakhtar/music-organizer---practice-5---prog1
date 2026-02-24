@@ -1,14 +1,14 @@
 #BlueJ package file
 editor.fx.0.height=880
 editor.fx.0.width=898
-editor.fx.0.x=68
-editor.fx.0.y=70
+editor.fx.0.x=69
+editor.fx.0.y=132
 objectbench.height=299
 objectbench.width=506
 package.divider.horizontal=0.5469083155650319
 package.divider.vertical=0.6741214057507987
 package.editor.height=626
-package.editor.width=844
+package.editor.width=826
 package.editor.x=0
 package.editor.y=0
 package.frame.height=1039
@@ -30,4 +30,4 @@ target1.showInterface=false
 target1.type=ClassTarget
 target1.width=120
 target1.x=180
-target1.y=110
+target1.y=120
